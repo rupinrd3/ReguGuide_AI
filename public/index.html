@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Content Reports Dashboard</title>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Content Reports</h1>
+    <table id="reportsTable">
+        <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Comment</th>
+            <th>Reported Content</th>
+            <th>Status</th>
+        </tr>
+    </table>
+
+    <script>
+        // Your Firebase config from Firebase Console
+        const firebaseConfig = {
+            // Replace with your config from Firebase Console
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+
+        // Load reports
+        db.collection("content_reports").orderBy("timestamp", "desc")
+            .get()
+            .then((querySnapshot) => {
+                querySnapshot.forEach((doc) => {
+                    const data = doc.data();
+                    const row = document.createElement('tr');
+
+                    row.innerHTML = `
+            <td>${data.formattedDate}</td>
+            <td>${data.reportTypeDisplay}</td>
+            <td>${data.userComment}</td>
+            <td>${data.reportedContent}</td>
+            <td>${data.status}</td>
+          `;
+
+                    document.getElementById('reportsTable').appendChild(row);
+                });
+            });
+    </script>
+</body>
+
+</html>

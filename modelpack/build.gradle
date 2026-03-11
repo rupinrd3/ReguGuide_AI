@@ -1,0 +1,22 @@
+    plugins {
+        id 'com.android.asset-pack'
+    }
+
+    assetPack {
+        packName = "modelpack"
+        dynamicDelivery {
+            deliveryType = "install-time"
+        }
+    }
+
+
+// plugins {
+//     id 'com.android.asset-pack'
+// }
+
+// assetPack {
+//     packName = "modelpack" // Directory name for the asset pack
+//     dynamicDelivery {
+//         deliveryType = "install-time"
+//     }
+// }

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="DarkPrimary">#89B4FA</color>
+    <color name="DarkSecondary">#74C7EC</color>
+    <color name="DarkTertiary">#F5C2E7</color>
+    <color name="DarkSurface">#1E1E2E</color>
+    <color name="DarkBackground">#11111B</color>
+    <color name="DarkOnPrimary">#FFFFFF</color>
+    <color name="DarkOnSurface">#FFFFFF</color>
+    <color name="UserMessageDark">#1A237E</color>
+    <color name="BotMessageDark">#424242</color>
+</resources>

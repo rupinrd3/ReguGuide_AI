@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="LightPrimary">#1E88E5</color>
+    <color name="LightSecondary">#0277BD</color>
+    <color name="LightTertiary">#E91E63</color>
+    <color name="LightSurface">#FAFAFA</color>
+    <color name="LightBackground">#FFFFFF</color>
+    <color name="LightOnPrimary">#FFFFFF</color>
+    <color name="LightOnSurface">#000000</color>
+    <color name="UserMessageLight">#E3F2FD</color>
+    <color name="BotMessageLight">#F5F5F5</color>
+    
+    <!-- Add dark theme colors here -->
+    <color name="DarkPrimary">#89B4FA</color>
+    <color name="DarkSecondary">#74C7EC</color>
+    <color name="DarkTertiary">#F5C2E7</color>
+    <color name="DarkSurface">#1E1E2E</color>
+    <color name="DarkBackground">#11111B</color>
+    <color name="DarkOnPrimary">#FFFFFF</color>
+    <color name="DarkOnSurface">#FFFFFF</color>
+    <color name="UserMessageDark">#1A237E</color>
+    <color name="BotMessageDark">#424242</color>
+</resources>

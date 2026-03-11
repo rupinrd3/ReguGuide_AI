@@ -1,0 +1,4 @@
+/build
+src/main/assets/*.gguf
+src/main/assets/*.ggml
+src/main/assets/*.bin

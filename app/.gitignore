@@ -1,0 +1,7 @@
+/build
+/release
+/debug
+google-services.json
+keystore.properties
+*.gguf
+*.ggml
