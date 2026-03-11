@@ -25,3 +25,27 @@ SOFTWARE.
 This project incorporates llama.cpp (https://github.com/ggerganov/llama.cpp),
 which is also licensed under the MIT License.
 Copyright (c) 2023 Georgi Gerganov
+
+---
+
+THIRD-PARTY MODEL NOTICE — Llama 3.2
+
+The fine-tuned model weights distributed with this application (final_model_q8.gguf)
+are derived from Llama 3.2, developed by Meta Platforms, Inc.
+
+Llama 3.2 is licensed under the Llama 3.2 Community License Agreement, available at:
+https://www.llama.com/llama3_2/license/
+
+Copyright (c) Meta Platforms, Inc. All Rights Reserved.
+
+The fine-tuning of the base model on Indian banking regulatory guidelines was
+performed by Rupin Desai.
+
+Use of the model weights is subject to the terms of the Llama 3.2 Community License.
+In particular, the model is provided for RESEARCH PURPOSES ONLY and may not be used
+for commercial purposes without a separate licence from Meta Platforms, Inc.
+Modification or redistribution of the model weights is not permitted without
+prior written permission.
+
+The MIT License above applies solely to the application source code in this
+repository. It does not extend to the Llama 3.2 model weights.

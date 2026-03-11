@@ -567,8 +567,11 @@ All conversation data is stored **only in the on-device Room (SQLite) database**
 
 ## License
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for the full text.
+| Component | License |
+|---|---|
+| App source code (this repo) | [MIT License](LICENSE) — Copyright (c) 2025 ReguChat AI |
+| [llama.cpp](https://github.com/ggerganov/llama.cpp) | MIT License — Copyright (c) 2023 Georgi Gerganov |
+| Llama 3.2 base model weights | [Llama 3.2 Community License](https://www.llama.com/llama3_2/license/) — Meta Platforms, Inc. |
+| Jetpack Compose / Room / DataStore / Navigation | Apache 2.0 |
 
-This project incorporates [llama.cpp](https://github.com/ggerganov/llama.cpp) by Georgi Gerganov, also licensed under the MIT License.
-
-Third-party Android libraries (Jetpack Compose, Room, DataStore, Navigation) are licensed under the Apache 2.0 License.
+> **Important:** The fine-tuned model weights (`final_model_q8.gguf`) are derived from Llama 3.2 and are subject to the [Llama 3.2 Community License Agreement](https://www.llama.com/llama3_2/license/). The model is provided for **research purposes only** and may not be used commercially without a separate licence from Meta Platforms, Inc. The MIT licence covers the application source code only — it does not extend to the model weights.
